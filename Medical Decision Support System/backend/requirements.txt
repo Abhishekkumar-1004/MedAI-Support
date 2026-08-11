@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic[email]
+python-multipart
+pdfplumber
+PyMuPDF
+google-generativeai
+python-dotenv
+python-jose[cryptography]
+passlib[bcrypt]
+pandas
+matplotlib
+pytest
+Pillow
